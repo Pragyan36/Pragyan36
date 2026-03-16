@@ -28,11 +28,14 @@
 - Android Studio
 - VS Code
 - Postman
+- Jenkins 
 
 
 ## 🌐 Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: Add your LinkedIn link here
+- GitHub: https://github.com/Pragyan36
+- LinkedIn: www.linkedin.com/in/pragyanmaharjan
+
+
 
 ⭐️ Always open to learning new technologies and collaborating on interesting projects.
